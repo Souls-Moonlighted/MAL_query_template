@@ -1,6 +1,6 @@
-# anistats_request
+# MAL_query_template
 
-`anistats_request` is a Python project for fetching anime and manga data from the MyAnimeList (MAL) API and saving the responses as JSON files. Requests are defined in TOML configuration files, and `uv` is used to manage dependencies and the Python environment.
+`MAL_query_template` is a Python project for fetching anime and manga data from the MyAnimeList (MAL) API and saving the responses as JSON files. Requests are defined in TOML configuration files, and `uv` is used to manage dependencies and the Python environment.
 
 ## Requirements
 
@@ -71,8 +71,8 @@ See [configs/config_examples.toml](configs/config_examples.toml) for a complete 
 ```python
 from pathlib import Path
 
-from anistats_request.config import RequestConfigs
-from anistats_request.request import create_request
+from MAL_query_template.config import RequestConfigs
+from MAL_query_template.request import create_request
 
 configs = RequestConfigs.load_config("configs/config_examples.toml")
 output_dir = Path("data/raw")
@@ -87,6 +87,10 @@ print(paths)
 ```
 
 Set `MAL_CLIENT_ID` in the environment before starting the Python process. `create_request()` propagates HTTP and file-writing errors to the caller.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ## Documentation
 

@@ -4,7 +4,7 @@ from pathlib import Path
 
 import requests
 
-from anistats_request.config import RequestConfig, RequestConfigs
+from MAL_query_template.config import RequestConfig, RequestConfigs
 
 API_BASE_URL = "https://api.myanimelist.net/v2"
 

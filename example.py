@@ -2,8 +2,8 @@
 
 from pathlib import Path
 
-from anistats_request.config import RequestConfigs
-from anistats_request.request import create_request
+from MAL_query_template.config import RequestConfigs
+from MAL_query_template.request import create_request
 
 PROJECT_DIR = Path(__file__).resolve().parent
 CONFIG_PATH = PROJECT_DIR / "configs" / "config_examples.toml"
